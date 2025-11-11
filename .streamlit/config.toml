@@ -1,0 +1,15 @@
+[theme]
+# Romantic pink/red as the primary color
+primaryColor = "#FF6B6B"
+
+# Soft, light background for a romantic feel
+backgroundColor = "#FFF5F5"
+
+# Slightly darker soft background for contrast
+secondaryBackgroundColor = "#FFE4E1"
+
+# Dark text for readability
+textColor = "#333333"
+
+# Use a clean, modern font
+font = "sans serif"
